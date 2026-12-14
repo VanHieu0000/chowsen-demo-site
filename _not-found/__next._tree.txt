@@ -1,4 +1,4 @@
-:HL["/chowsen-demo-site/_next/static/chunks/1_iy20f4445ij.css","style"]
+:HL["/chowsen-demo-site/_next/static/chunks/0ripjqspe5pw4.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ZiIoI31eq5ziNkj5j39rJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"57rjgSSUoWXb_oS7x1MsX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
