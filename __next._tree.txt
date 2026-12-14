@@ -1,6 +1,6 @@
-:HL["/chowsen-demo-site/_next/static/chunks/2ex_l2pjnig1m.css","style"]
+:HL["/chowsen-demo-site/_next/static/chunks/2hjlup7o0if9k.css","style"]
 :HL["/chowsen-demo-site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/chowsen-demo-site/_next/static/media/e63a1e1e84be0eb7-s.p.20jfceqj9zyw9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/chowsen-demo-site/_next/static/media/eb0019bf3bafce60-s.p.3slq8sz4zhb1g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"i5oL4gFvMYPFXApg-slNf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"69epTOhDbahm2BUTr2tNE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
