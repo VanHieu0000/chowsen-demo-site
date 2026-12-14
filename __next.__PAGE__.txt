@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/chowsen-demo-site/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/chowsen-demo-site/_next/static/chunks/2r0fc9o7q0bj3.js"
+9:"/chowsen-demo-site/_next/static/chunks/1a_ke_u_-z9qm.js"
+a:"/chowsen-demo-site/_next/static/chunks/2zb93rr02u88h.js"
+b:"ExperienceProvider"
+c:I[23954,["$2","$8","$9","$a"],"$b"]
+d:I[36426,["$2","$8","$9","$a"],"Nav"]
+e:I[66326,["$2","$8","$9","$a"],"Hero"]
+f:I[58422,["$2","$8","$9","$a"],"MoodSection"]
+10:"AssistantSection"
+11:I[26616,["$2","$8","$9","$a"],"$10"]
+12:"RestaurantSection"
+13:I[78443,["$2","$8","$9","$a"],"$12"]
+14:I[42851,["$2","$8","$9","$a"],"TogetherSection"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:I[27201,["$2"],"IconMark"]
+:HL["/chowsen-demo-site/_next/static/chunks/2ex_l2pjnig1m.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lc",null,{"children":[["$","$Ld",null,{}],["$","main",null,{"children":[["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L11",null,{}],["$","$L13",null,{}],["$","$L14",null,{}]]}],["$","footer",null,{"className":"border-t border-line pt-20","children":["$","div",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8","children":[["$","div",null,{"className":"flex flex-col justify-between gap-10 lg:flex-row lg:items-end","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"Hungry yet?"}],["$","a",null,{"href":"#moods","className":"group mt-5 block","children":["$","span",null,{"className":"font-display block text-5xl leading-none text-cream sm:text-7xl","children":["Stop wondering.",["$","br",null,{}],["$","em",null,{"className":"text-saffron transition-colors group-hover:text-saffron-2","children":"Start craving."}]]}]}]]}],["$","a",null,{"href":"#assistant","className":"inline-flex items-center gap-3 self-start rounded-full bg-cream px-7 py-4 font-semibold text-ink transition-colors hover:bg-saffron lg:self-auto","children":["Ask Chowsen ",["$","span",null,{"aria-hidden":true,"children":"→"}]]}]]}],["$","div",null,{"className":"mt-20 overflow-hidden","aria-hidden":true,"children":["$","span",null,{"className":"font-display inline-flex items-baseline italic block text-[24vw] leading-[0.8] text-ink-3 lg:text-[17rem]","children":["chows",["$","span",null,{"className":"relative","children":["e",["$","span",null,{"className":"absolute left-[48%] top-[64%] h-[0.66em] w-[0.66em] -translate-x-1/2 -translate-y-1/2 rounded-full border-[0.045em] border-saffron/30"}]]}],"n"]}]}],["$","div",null,{"className":"flex flex-col gap-3 border-t border-line py-7 text-xs text-faint sm:flex-row sm:justify-between","children":[["$","p",null,{"children":"Design demo. The assistant runs on a local demo engine with a sample menu and sample restaurants."}],["$","p",null,{"children":"Food photography via Unsplash."}]]}]]}]}]]}],[["$","script","script-0",{"src":"/chowsen-demo-site/_next/static/chunks/2r0fc9o7q0bj3.js","async":true}],["$","script","script-1",{"src":"/chowsen-demo-site/_next/static/chunks/1a_ke_u_-z9qm.js","async":true}],["$","script","script-2",{"src":"/chowsen-demo-site/_next/static/chunks/2zb93rr02u88h.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/chowsen-demo-site/_next/static/chunks/2ex_l2pjnig1m.css","precedence":"next"}],["$","script","script-0",{"src":"/chowsen-demo-site/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","className":"iEJfwa_variable oU7Siq_variable antialiased","children":["$","body",null,{"className":"grain min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0f0c0a"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Chowsen · Good food starts with a good decision"}],["$","meta","1",{"name":"description","content":"Tell Chowsen your mood and it helps you decide what to eat, alone or together. Design demo with sample data."}],["$","link","2",{"rel":"icon","href":"/chowsen-demo-site/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1d","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$6"}},"u":"$@1f","b":"i5oL4gFvMYPFXApg-slNf"}
+17:null
+6:300
+1f:true
+6:C
+5:"$undefined"
+1e:"$undefined"
+18:"$undefined"
